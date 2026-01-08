@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender & To-Do Liste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📅 Kalender & To-Do Liste</h1>
+        
+        <div class="calendar-header">
+            <button id="prevMonth">← Vorherig</button>
+            <h2 id="currentMonth"></h2>
+            <button id="nextMonth">Nächste →</button>
+        </div>
+
+        <div class="calendar" id="calendar"></div>
+
+        <div class="todo-section">
+            <h3 id="selectedDate">Wähle einen Tag aus</h3>
+            <div class="todo-input-container">
+                <input type="text" class="todo-input" id="todoInput" placeholder="Neue Aufgabe hinzufügen..." disabled>
+                <button class="add-btn" id="addBtn" disabled>+ Hinzufügen</button>
+            </div>
+            <ul class="todo-list" id="todoList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
